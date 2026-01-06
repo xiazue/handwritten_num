@@ -13,9 +13,9 @@ import tensorflow as tf
 
 # # Data augmentation as part of the model
 # data_augmentation = tf.keras.Sequential([
-#     tf.keras.layers.RandomRotation(0.0),  #% rotation
-#     tf.keras.layers.RandomTranslation(0, 0),  #% shift
-#     tf.keras.layers.RandomZoom(-0)  #% zoom
+#     tf.keras.layers.RandomRotation(0.24),  #% rotation
+#     tf.keras.layers.RandomTranslation(0.2, 0.2),  #% shift
+#     tf.keras.layers.RandomZoom(-0.2, 0.2)  #% zoom
 # ])
 
 # model = tf.keras.models.Sequential([
