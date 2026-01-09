@@ -22,8 +22,8 @@ import tensorflow as tf
 # model = tf.keras.models.Sequential([
 #     data_augmentation,  # Augmentation happens here during training
 #     tf.keras.layers.Flatten(input_shape=(28, 28, 1)),
-#     tf.keras.layers.Dense(128, activation='relu'),
-#     tf.keras.layers.Dense(128, activation='relu'),
+#     tf.keras.layers.Dense(128, activation='sigmoid'),
+#     tf.keras.layers.Dense(128, activation='sigmoid'),
 #     tf.keras.layers.Dense(10, activation='softmax')
 # ])
 
